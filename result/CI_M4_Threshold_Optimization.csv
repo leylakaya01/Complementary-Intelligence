@@ -1,0 +1,4 @@
+Model,Default_Threshold,Optimized_Threshold,Default_Accuracy,Optimized_Accuracy
+Activity Only,0.5,0.11697527724345011,0.8175,0.885625
+Geometry Only,0.5,0.07363017632140778,0.891875,0.97375
+CI-M4 Combined,0.5,0.04908733297259784,0.871875,0.966875
